@@ -21,9 +21,9 @@ Cuero, papel marfil, tinta y un poco de calma.
 
 ## Un lugar tranquilo para escribir
 
-Whispers of a Diary nace de una idea sencilla: que escribir sea fácil, sereno y agradable.
+Whispers of a Diary nace de una idea sencilla: que una app de diario se sienta... como un diario.
 
-Abres el libro y llegas directamente a la página de hoy. Sin cuentas, sin avisos, sin ruido. Solo tú, una hoja en blanco y todo el tiempo del mundo.
+Sin cuentas, sin avisos, sin ruido. Solo tú, una hoja en blanco y todo el tiempo del mundo.
 
 No es un libro de verdad ni pretende serlo. Conserva lo mejor de uno (la portada, el papel, la tinta, el gesto de pasar página) y lo deja vivir cómodamente en una pantalla.
 
@@ -37,17 +37,16 @@ No es un libro de verdad ni pretende serlo. Conserva lo mejor de uno (la portada
 
 La portada es de cuero oscuro, con un doble filete dorado y el título apenas grabado. Al abrirla, las páginas se van pasando una a una, como si buscaras el día entre las hojas, hasta detenerse en hoy.
 
-Y cuando quieras cerrarlo, basta con un doble toque.
+Y cuando quieras cerrar el libro, basta con un doble toque.
 
 <br>
 
 ## Una página para cada día
 
-Cada día tiene su propia hoja de papel marfil, con un margen suave junto al lomo y el borde de las páginas apilado a un lado.
+Cada día tiene su propia hoja de papel, con un margen suave junto al lomo y el borde de las páginas apilado a un lado.
 
 - **Se guarda sola.** Escribes y la página recuerda por ti, siempre en tu dispositivo.
 - **Pasas página como en un libro.** Arrastras el dedo y la hoja se pliega siguiendo tu movimiento, dejando ver el reverso. También hay flechas visibles y un selector de fecha, por si prefieres tocar.
-- **El teclado aparece cuando lo necesitas.** Al tocar el texto. Si tocas el espacio vacío de la página, no se mueve nada.
 - **Un menú a un deslizamiento.** Desliza hacia arriba desde la parte baja de la página para añadir una foto, cerrar el libro o ir a los ajustes.
 
 <br>
@@ -64,7 +63,7 @@ Cada día tiene su propia hoja de papel marfil, con un margen suave junto al lom
 
 Pensadas para que parezca escrito de verdad, sin recargar. Y siempre legibles.
 
-**Cuatro tintas**: oscura, azul, rojo apagado y verde. Cambiar de color solo afecta a lo que escribas después; lo que ya está escrito conserva el suyo.
+**Cuatro tintas**: oscura, azul, rojo apagado y verde. Cambiar de color solo afecta a lo que escribas después, como si escribieras con un boligrafo de verdad; lo que ya está escrito conserva el suyo.
 
 **Formato en cualquier palabra.** Mantén pulsado para seleccionar y elige negrita, cursiva, subrayado, tachado o resaltado en amarillo, rosa o verde.
 
