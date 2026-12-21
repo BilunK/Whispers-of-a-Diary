@@ -8,22 +8,14 @@
 
 <br>
 
-<img src="docs/portada.png" width="190" alt="Portada de cuero del diario">&nbsp;
-<img src="docs/escritura.png" width="190" alt="Página de escritura sobre papel marfil">&nbsp;
-<img src="docs/foto.png" width="190" alt="Una foto con marco de polaroid">&nbsp;
-<img src="docs/indice.png" width="190" alt="Calendario como índice del diario">
-
-<br>
-<br>
-
 Un diario personal para el móvil, con alma de libro.<br>
 Cuero, papel marfil, tinta y un poco de calma.
 
-</div>
-
 <br>
 
----
+· · ·
+
+</div>
 
 <br>
 
@@ -34,6 +26,10 @@ Whispers of a Diary nace de una idea sencilla: que escribir sea fácil, sereno y
 Abres el libro y llegas directamente a la página de hoy. Sin cuentas, sin avisos, sin ruido. Solo tú, una hoja en blanco y todo el tiempo del mundo.
 
 No es un libro de verdad ni pretende serlo. Conserva lo mejor de uno (la portada, el papel, la tinta, el gesto de pasar página) y lo deja vivir cómodamente en una pantalla.
+
+<br>
+
+<div align="center">· · ·</div>
 
 <br>
 
@@ -56,30 +52,21 @@ Cada día tiene su propia hoja de papel marfil, con un margen suave junto al lom
 
 <br>
 
-## Escribe a tu manera
+<div align="center">· · ·</div>
 
-<table>
-<tr>
-<td valign="top">
+<br>
+
+## Escribe a tu manera
 
 **Nueve tipos de letra**, desde la escritura a mano hasta la tipografía de libro:
 
-*Manuscrita* · *Casual* · *Cuaderno* · *Bolígrafo* · *Pluma* · *Cursiva* · *Caligrafía* · Serif · Sans
+> *Manuscrita* · *Casual* · *Cuaderno* · *Bolígrafo* · *Pluma* · *Cursiva* · *Caligrafía* · Serif · Sans
 
 Pensadas para que parezca escrito de verdad, sin recargar. Y siempre legibles.
 
-**Cuatro tintas** (oscura, azul, rojo apagado y verde). Cambiar de color solo afecta a lo que escribas después: lo que ya está escrito conserva el suyo.
+**Cuatro tintas**: oscura, azul, rojo apagado y verde. Cambiar de color solo afecta a lo que escribas después; lo que ya está escrito conserva el suyo.
 
 **Formato en cualquier palabra.** Mantén pulsado para seleccionar y elige negrita, cursiva, subrayado, tachado o resaltado en amarillo, rosa o verde.
-
-</td>
-<td width="220" align="center">
-
-<img src="docs/ajustes.png" width="200" alt="Personalización de letra, tinta y papel">
-
-</td>
-</tr>
-</table>
 
 <br>
 
@@ -88,6 +75,10 @@ Pensadas para que parezca escrito de verdad, sin recargar. Y siempre legibles.
 Algunos días merecen algo más que palabras. Añade una foto a cualquier página y aparecerá, abajo a la izquierda, como una pequeña polaroid.
 
 Al tocarla se abre con su marco blanco y la fecha escrita a mano. El marco se adapta a la foto: más ancho si es apaisada, más alto si es vertical.
+
+<br>
+
+<div align="center">· · ·</div>
 
 <br>
 
@@ -103,7 +94,11 @@ Al tocarla se abre con su marco blanco y la fecha escrita a mano. El marco se ad
 
 El papel puede ser **marfil** (cálido, el de siempre), **noche** (oscuro, para leer sin molestar) o **automático**, siguiendo a tu móvil.
 
-Las animaciones pueden ser completas, reducidas o desaparecer del todo. Respeta también la opción de reducir movimiento de tu sistema.
+Las animaciones pueden ser completas, reducidas o desaparecer del todo. También se respeta la opción de reducir movimiento de tu sistema.
+
+<br>
+
+<div align="center">· · ·</div>
 
 <br>
 
@@ -128,19 +123,23 @@ Un diario es lo más privado que existe, y así se trata.
 
 <br>
 
+<div align="center">· · ·</div>
+
+<br>
+
 ## Colores
 
 Una paleta cálida y contenida: el cuero y el papel hacen casi todo, y los acentos se usan solo cuando hace falta.
 
-| | Color | Dónde vive |
+| Color | Código | Dónde vive |
 |---|---|---|
-| ![](https://img.shields.io/badge/%20%20%20%20%20-F1E7D5?style=flat-square) | **Papel marfil** `#F1E7D5` | Las páginas |
-| ![](https://img.shields.io/badge/%20%20%20%20%20-E2D2B9?style=flat-square) | **Pergamino** `#E2D2B9` | Tarjetas y superficies |
-| ![](https://img.shields.io/badge/%20%20%20%20%20-503528?style=flat-square) | **Cuero** `#503528` | La portada y el marco |
-| ![](https://img.shields.io/badge/%20%20%20%20%20-392B23?style=flat-square) | **Tinta** `#392B23` | El texto |
-| ![](https://img.shields.io/badge/%20%20%20%20%20-B08A52?style=flat-square) | **Latón mate** `#B08A52` | Filetes y pequeños detalles |
-| ![](https://img.shields.io/badge/%20%20%20%20%20-794B4A?style=flat-square) | **Vino apagado** `#794B4A` | Marcadores y selección |
-| ![](https://img.shields.io/badge/%20%20%20%20%20-707456?style=flat-square) | **Oliva** `#707456` | Un acento suave |
+| **Papel marfil** | `#F1E7D5` | Las páginas |
+| **Pergamino** | `#E2D2B9` | Tarjetas y superficies |
+| **Cuero** | `#503528` | La portada y el marco |
+| **Tinta** | `#392B23` | El texto |
+| **Latón mate** | `#B08A52` | Filetes y pequeños detalles |
+| **Vino apagado** | `#794B4A` | Marcadores y selección |
+| **Oliva** | `#707456` | Un acento suave |
 
 <br>
 
