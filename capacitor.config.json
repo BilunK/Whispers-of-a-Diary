@@ -3,5 +3,13 @@
   "appName": "Whispers of a Diary",
   "webDir": "www",
   "backgroundColor": "#503528",
-  "server": { "androidScheme": "https" }
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_diary",
+      "iconColor": "#B08A52"
+    }
+  }
 }
