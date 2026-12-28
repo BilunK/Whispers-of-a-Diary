@@ -47,6 +47,8 @@ Y si quieres, la decoras con **pegatinas**: sube una imagen (PNG o JPG) y se col
 
 Cuando esté a tu gusto, un toque en el check la guarda. La portada solo se cambia desde ahí, así que nada se mueve por accidente.
 
+El color que elijas se extiende a todo el libro: el marco de cada página, los textos de la barra, y el papel, las tarjetas y los acentos del índice y los ajustes toman su mismo tono, de día y de noche, para que todo combine.
+
 <br>
 
 ## Una página para cada día
